@@ -1,0 +1,2437 @@
+{
+  "A$AP Rocky": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 42303469
+  },
+  "Alemeda": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 472433
+  },
+  "Chezile": {
+    "raw": "chillout",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 9701715
+  },
+  "Clairo": {
+    "raw": "bedroom pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 16973815
+  },
+  "Doechii": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 26912382
+  },
+  "Ecca Vandal": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 598659
+  },
+  "GloRilla": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 17522250
+  },
+  "Larry June": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 3112477
+  },
+  "Luh Tyler": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 2035284
+  },
+  "T-Pain": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 25261457
+  },
+  "Thundercat": {
+    "raw": "funk",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 12679976
+  },
+  "Zack Fox": {
+    "raw": "trap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 453932
+  },
+  "12 Stones": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 481660
+  },
+  "A Perfect Circle": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 2475555
+  },
+  "Acid Bath": {
+    "raw": "Sludge",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 553838
+  },
+  "Alestorm": {
+    "raw": "folk metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 678045
+  },
+  "Alkaline Trio": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 780503
+  },
+  "All Shall Perish": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 139737
+  },
+  "All Time Low": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 8523500
+  },
+  "August Burns Red": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 794685
+  },
+  "Bad Omens": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 6967892
+  },
+  "Bilmuri": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1775617
+  },
+  "Black Veil Brides": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2616326
+  },
+  "blink-182": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 19825341
+  },
+  "Bring Me The Horizon": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 13698028
+  },
+  "Bruce Dickinson": {
+    "raw": "heavy metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 455942
+  },
+  "Carcass": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 339130
+  },
+  "Chevelle": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 6267768
+  },
+  "Chimaira": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 151785
+  },
+  "Chiodos": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 597490
+  },
+  "Crossfade": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 2995394
+  },
+  "Dayseeker": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2262222
+  },
+  "Deftones": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 18005367
+  },
+  "Demon Hunter": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 380039
+  },
+  "DevilDriver": {
+    "raw": "groove metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 325265
+  },
+  "Dope": {
+    "raw": "industrial metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 25507
+  },
+  "DragonForce": {
+    "raw": "Power metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1840219
+  },
+  "Dream Theater": {
+    "raw": "Progressive metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1616992
+  },
+  "Dry Kill Logic": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 248985
+  },
+  "Dying Wish": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 194471
+  },
+  "Exodus": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 616525
+  },
+  "Failure": {
+    "raw": "space rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 271760
+  },
+  "Fear Factory": {
+    "raw": "industrial metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 779091
+  },
+  "Flyleaf with Lacey Sturm": {
+    "raw": null,
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 420263
+  },
+  "Gloryhammer": {
+    "raw": "Power metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 399532
+  },
+  "Good Charlotte": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 5939281
+  },
+  "GWAR": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 148667
+  },
+  "Hatebreed": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 788943
+  },
+  "Hinder": {
+    "raw": "rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 5257427
+  },
+  "Hollywood Undead": {
+    "raw": "rapcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 4075147
+  },
+  "Hoobastank": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 13470252
+  },
+  "Hot Milk": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 369590
+  },
+  "Imminence": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 875911
+  },
+  "Kittie": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 825487
+  },
+  "Knocked Loose": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1588593
+  },
+  "Korn": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 13649290
+  },
+  "LANDMVRKS": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 716380
+  },
+  "Left To Suffer": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 377743
+  },
+  "Machine Head": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1395264
+  },
+  "Marilyn Manson": {
+    "raw": "industrial",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 6829391
+  },
+  "Memphis May Fire": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1448357
+  },
+  "Mudvayne": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1988452
+  },
+  "Nails": {
+    "raw": "grindcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 99928
+  },
+  "Nonpoint": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 880918
+  },
+  "Northlane": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 430276
+  },
+  "Power Trip": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 181474
+  },
+  "Powerwolf": {
+    "raw": "Power metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1153363
+  },
+  "Quannnic": {
+    "raw": "shoegaze",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 706970
+  },
+  "Return To Dust": {
+    "raw": "Grunge",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 140702
+  },
+  "Rev Theory": {
+    "raw": "hard rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 822673
+  },
+  "Rob Zombie": {
+    "raw": "industrial metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 7227742
+  },
+  "Scary Kids Scaring Kids": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 239783
+  },
+  "Scowl": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 226792
+  },
+  "Seven Hours After Violet": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 35329
+  },
+  "Sick Puppies": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1598993
+  },
+  "Slaughter To Prevail": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1303411
+  },
+  "Sleep Theory": {
+    "raw": "alternative metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 2800992
+  },
+  "Snot": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 3510140
+  },
+  "Snuffed On Sight": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 174998
+  },
+  "Speed": {
+    "raw": "j-pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 2024524
+  },
+  "Spineshank": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 255927
+  },
+  "State Champs": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 757113
+  },
+  "Static-X": {
+    "raw": "industrial metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1800003
+  },
+  "Story of the Year": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1647262
+  },
+  "Sunami": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 239860
+  },
+  "Taking Back Sunday": {
+    "raw": "emo",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2749541
+  },
+  "Testament": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 841186
+  },
+  "The All-American Rejects": {
+    "raw": "rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 11076888
+  },
+  "The Ataris": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 937054
+  },
+  "The Dillinger Escape Plan": {
+    "raw": "mathcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 176073
+  },
+  "The Plot In You": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 3096627
+  },
+  "The Red Jumpsuit Apparatus": {
+    "raw": "alternative",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 4993692
+  },
+  "Thornhill": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 558452
+  },
+  "Thrown": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 647480
+  },
+  "Trivium": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1815302
+  },
+  "Violent Vira": {
+    "raw": "alternative metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1823675
+  },
+  "Winds of Plague": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 47084
+  },
+  "Yngwie Malmsteen": {
+    "raw": "heavy metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 415076
+  },
+  "Alex Amen": {
+    "raw": "indie folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 208222
+  },
+  "Amble": {
+    "raw": "irish",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1570489
+  },
+  "Cage The Elephant": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 15627816
+  },
+  "Car Seat Headrest": {
+    "raw": "Lo-Fi",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1369434
+  },
+  "Confidence Man": {
+    "raw": "dance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1141384
+  },
+  "Disco Lines": {
+    "raw": "dance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 22075559
+  },
+  "Djo": {
+    "raw": "psychedelic pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 46835866
+  },
+  "Doja Cat": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 56816390
+  },
+  "Dylan Gossett": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 3547898
+  },
+  "Feid": {
+    "raw": "Reggaeton",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 37519034
+  },
+  "Flowerovlove": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 836706
+  },
+  "Fujii Kaze": {
+    "raw": "j-pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 7236062
+  },
+  "Gigi Perez": {
+    "raw": "bedroom pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 27853175
+  },
+  "Girl Tones": {
+    "raw": "female vocalists",
+    "bucketed": "Unknown",
+    "spotify_monthly_listeners": 127435
+  },
+  "Good Neighbours": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 5466173
+  },
+  "Hans Williams": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1683101
+  },
+  "Haute & Freddy": {
+    "raw": "synthpop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 953491
+  },
+  "Hozier": {
+    "raw": "blues",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 41714425
+  },
+  "Japanese Breakfast": {
+    "raw": "dream pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1837852
+  },
+  "Joey Valence & Brae": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 4731362
+  },
+  "John Summit": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 13662153
+  },
+  "Julie": {
+    "raw": "shoegaze",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 685875
+  },
+  "Latin Mafia": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 8242796
+  },
+  "Luke Combs": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 27921958
+  },
+  "Magdalena Bay": {
+    "raw": "synthpop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 4129232
+  },
+  "Marina": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 14492820
+  },
+  "Midnight Generation": {
+    "raw": "dance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 347275
+  },
+  "MJ Lenderman": {
+    "raw": "Alt-country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 553486
+  },
+  "Modest Mouse": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 5071971
+  },
+  "Ocean Alley": {
+    "raw": "australian",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 2832033
+  },
+  "Pierce The Veil": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 10093711
+  },
+  "Polo & Pan": {
+    "raw": "indie pop",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2440533
+  },
+  "Rainbow Kitten Surprise": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 7250204
+  },
+  "Rilo Kiley": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 424074
+  },
+  "Role Model": {
+    "raw": "8-bit",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 9356555
+  },
+  "Sabrina Carpenter": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 64767112
+  },
+  "Sammy Virji": {
+    "raw": "UK Garage",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5580215
+  },
+  "Skrilla": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 1452295
+  },
+  "Tanner Usrey": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 1417553
+  },
+  "The Backseat Lovers": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 5573736
+  },
+  "The Dare": {
+    "raw": "Electroclash",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1052241
+  },
+  "Vincent Lima": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 491861
+  },
+  "Wet Leg": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 4433531
+  },
+  "Wild Rivers": {
+    "raw": "folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 2316832
+  },
+  "Yoke Lore": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 2277788
+  },
+  "Zeds Dead": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1926649
+  },
+  "Zinadelphia": {
+    "raw": "guitar",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 635036
+  },
+  "Asking Alexandria": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2670730
+  },
+  "Avril Lavigne": {
+    "raw": "pop rock",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 27022471
+  },
+  "Bad Religion": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1310042
+  },
+  "Beartooth": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1794885
+  },
+  "Blink-182": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 19825341
+  },
+  "Crown the Empire": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 554264
+  },
+  "Destroy Boys": {
+    "raw": "Garage Rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1057804
+  },
+  "I Prevail": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 4477593
+  },
+  "Ice Nine Kills": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2454192
+  },
+  "Mayday Parade": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1732447
+  },
+  "Motionless in White": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 5552052
+  },
+  "Plain White T's": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 7079862
+  },
+  "Senses Fail": {
+    "raw": "emo",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 856396
+  },
+  "Sleeping with Sirens": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 3660553
+  },
+  "The Maine": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1046462
+  },
+  "The Story So Far": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 925068
+  },
+  "The Summer Set": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 291763
+  },
+  "We Came As Romans": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1833740
+  },
+  "Weezer": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 22724166
+  },
+  "Attack Attack!": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 449616
+  },
+  "Big Ass Truck": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 116902
+  },
+  "Blessthefall": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 739778
+  },
+  "Brand of Sacrifice": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 320674
+  },
+  "Cannibal Corpse": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 618584
+  },
+  "Cavalera": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 100982
+  },
+  "Escape The Fate": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2624483
+  },
+  "Fleshwater": {
+    "raw": "shoegaze",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 685230
+  },
+  "From Ashes To New": {
+    "raw": "rapcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1605959
+  },
+  "Full of Hell": {
+    "raw": "powerviolence",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 48802
+  },
+  "Gates to Hell": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 26916
+  },
+  "Hawthorne Heights": {
+    "raw": "emo",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1422830
+  },
+  "Insane Clown Posse": {
+    "raw": "Horrorcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 2528012
+  },
+  "It Dies Today": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 62604
+  },
+  "Kublai Khan TX": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 951175
+  },
+  "Liliac": {
+    "raw": "hard rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 52928
+  },
+  "Lorna Shore": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1044833
+  },
+  "Mugshot": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 208
+  },
+  "Municipal Waste": {
+    "raw": "thrash metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 281846
+  },
+  "Of Mice & Men": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1533053
+  },
+  "PeelingFlesh": {
+    "raw": "Slamming Brutal Death Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 350173
+  },
+  "Sanguisugabogg": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 175863
+  },
+  "Sebastian Bach": {
+    "raw": "hard rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 53851
+  },
+  "Set It Off": {
+    "raw": "pop punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 2964683
+  },
+  "Silly Goose": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 75319
+  },
+  "Smile Empty Soul": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 349782
+  },
+  "Spiritbox": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 3535703
+  },
+  "The Black Dahlia Murder": {
+    "raw": "Melodic Death Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 191841
+  },
+  "The Funeral Portrait": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 523167
+  },
+  "The Union Underground": {
+    "raw": "Nu Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 285442
+  },
+  "Three Days Grace": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 17520108
+  },
+  "Uncured": {
+    "raw": "Progressive metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 21331
+  },
+  "Upon A Burning Body": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 311474
+  },
+  "Whitechapel": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 527249
+  },
+  "Green Day": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 39392255
+  },
+  "IDLES": {
+    "raw": "post-punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1134587
+  },
+  "Inhaler": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1252713
+  },
+  "Lambrini Girls": {
+    "raw": "riot grrrl",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 470223
+  },
+  "Militarie Gun": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 263013
+  },
+  "Soft Play": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 476735
+  },
+  "4 Non Blondes": {
+    "raw": "rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 11698021
+  },
+  "DEVO": {
+    "raw": "new wave",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1553143
+  },
+  "Die Spitz": {
+    "raw": "punk rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 544608
+  },
+  "Hey, Nothing": {
+    "raw": "folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 416167
+  },
+  "Junior Varsity": {
+    "raw": "rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 350536
+  },
+  "Lucy Dacus": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1289212
+  },
+  "Mannequin Pussy": {
+    "raw": "noise rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 617635
+  },
+  "Public Enemy": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 1834236
+  },
+  "Sarah Kinsley": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1010508
+  },
+  "Songs for Kids": {
+    "raw": null,
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 1546204
+  },
+  "Sublime": {
+    "raw": "ska",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 14677587
+  },
+  "The Beaches": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1664048
+  },
+  "The Criticals": {
+    "raw": null,
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 60362
+  },
+  "The Marías": {
+    "raw": "dream pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 35162067
+  },
+  "The Stews": {
+    "raw": null,
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 248684
+  },
+  "TV on the Radio": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1486968
+  },
+  "Vampire Weekend": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 3652979
+  },
+  "2hollis": {
+    "raw": "cloud rap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3893719
+  },
+  "ARMNHMR": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 336221
+  },
+  "Artemas": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 15128809
+  },
+  "BigXthaPlug": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 21462829
+  },
+  "Bleachers": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 10050720
+  },
+  "BUNT.": {
+    "raw": "german",
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 10172929
+  },
+  "Claptone": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3491640
+  },
+  "Claude VonStroke": {
+    "raw": "minimal",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 224239
+  },
+  "Dombresky": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 609617
+  },
+  "Fcukers": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2140821
+  },
+  "FINNEAS": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 5897147
+  },
+  "Floating Points": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 685174
+  },
+  "Gesaffelstein": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 14494948
+  },
+  "Girl Math": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2150
+  },
+  "Glass Animals": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 21854301
+  },
+  "Gracie Abrams": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 34220468
+  },
+  "Hope Tala": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 443678
+  },
+  "Jamie xx": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2448414
+  },
+  "Jorja Smith": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 11030723
+  },
+  "Levity": {
+    "raw": "jazz",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 1012862
+  },
+  "Lexa Gates": {
+    "raw": "jazz rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 267407
+  },
+  "Ludacris": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 8826030
+  },
+  "MARINA": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 14492820
+  },
+  "Mark Ambor": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 7784763
+  },
+  "Matt Champion": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 392663
+  },
+  "Naomi Sharon": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 2440157
+  },
+  "Nourished by Time": {
+    "raw": "alternative rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 311782
+  },
+  "Orla Gartland": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 507760
+  },
+  "Rebecca Black": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 646564
+  },
+  "Royel Otis": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 8321667
+  },
+  "Still Woozy": {
+    "raw": "bedroom pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 3278567
+  },
+  "The Army, The Navy": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 939379
+  },
+  "Walker & Royce": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 513901
+  },
+  "Wallows": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 7010532
+  },
+  "Wasia Project": {
+    "raw": "my top songs",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1021904
+  },
+  "Wunderhorse": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1414195
+  },
+  "Alex Warren": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 51291470
+  },
+  "Amaarae": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 4973590
+  },
+  "Barry Can't Swim": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2615638
+  },
+  "Black Party": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 343532
+  },
+  "Bossman Dlow": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 6692135
+  },
+  "Chase & Status": {
+    "raw": "Drum and bass",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5547959
+  },
+  "Cloonee": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5275948
+  },
+  "Colby Acuff": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 1035583
+  },
+  "Daniel Allan": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 901904
+  },
+  "Dogpark": {
+    "raw": "rock",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 480777
+  },
+  "Dom Dolla": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 7250784
+  },
+  "Dominic Fike": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 58659488
+  },
+  "Dua Saleh": {
+    "raw": "experimental",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 419495
+  },
+  "Durand Bernarr": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 517172
+  },
+  "Flipturn": {
+    "raw": "indie rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 2055920
+  },
+  "Flux Pavilion": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1674562
+  },
+  "Foster The People": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 18064307
+  },
+  "Glass Beams": {
+    "raw": "funk",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 567924
+  },
+  "Gryffin": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 9379038
+  },
+  "Ian": {
+    "raw": "trap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3759655
+  },
+  "ISOxo": {
+    "raw": "american",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 693538
+  },
+  "Jev": {
+    "raw": "garage",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1370272
+  },
+  "JPEGMAFIA": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 1763925
+  },
+  "Kenny Mason": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 1522110
+  },
+  "La Femme": {
+    "raw": "french",
+    "bucketed": "Unknown",
+    "spotify_monthly_listeners": 1538138
+  },
+  "Layz": {
+    "raw": "Grime",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 127259
+  },
+  "Mariah The Scientist": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 6965795
+  },
+  "Maribou State": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3888181
+  },
+  "Marlon Hoffstadt": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 6230925
+  },
+  "Martin Garrix": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 21619629
+  },
+  "Mau P": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5179346
+  },
+  "Montell Fish": {
+    "raw": "gospel",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 11094887
+  },
+  "Olivia Rodrigo": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 46658443
+  },
+  "Orion Sun": {
+    "raw": "Lo-Fi",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1194070
+  },
+  "Overmono": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1041406
+  },
+  "Raecola": {
+    "raw": null,
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5220
+  },
+  "Ravyn Lenae": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 31804328
+  },
+  "Remi Wolf": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 3386677
+  },
+  "Salute": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 717337
+  },
+  "Sierra Ferrell": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 2599765
+  },
+  "Sofia Camara": {
+    "raw": "canada",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1167619
+  },
+  "Tape B": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 798495
+  },
+  "The Blessed Madonna": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 5289221
+  },
+  "Tyler, The Creator": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 41339485
+  },
+  "Viperactive": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 166211
+  },
+  "Xaviersobased": {
+    "raw": "plugg",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 1162682
+  },
+  "Young Miko": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 19332984
+  },
+  "999999999": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 390883
+  },
+  "Adam Ten": {
+    "raw": "Israel",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1205885
+  },
+  "Alex Chapman + Zoe Gitter": {
+    "raw": null,
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 11906
+  },
+  "Alignment": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 253029
+  },
+  "Annicka": {
+    "raw": null,
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1633581
+  },
+  "Ben Sterling": {
+    "raw": "UK",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 326644
+  },
+  "Crankdat": {
+    "raw": "melodic dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1263944
+  },
+  "DJ Gigola": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 218381
+  },
+  "Four Tet": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3467241
+  },
+  "Funk Tribu": {
+    "raw": "trance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1394018
+  },
+  "Gordo": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 4861076
+  },
+  "I Hate Models": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 438462
+  },
+  "James Hype": {
+    "raw": "british",
+    "bucketed": "Unknown",
+    "spotify_monthly_listeners": 11959577
+  },
+  "Linska": {
+    "raw": null,
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 286571
+  },
+  "Loco Dice": {
+    "raw": "minimal",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 125304
+  },
+  "Mersiv": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 184552
+  },
+  "Narciss": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 90129
+  },
+  "Nico Moreno": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1256576
+  },
+  "OTTA": {
+    "raw": "jazz",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 428069
+  },
+  "Peekaboo": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 952915
+  },
+  "Prospa": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 4207597
+  },
+  "Riordan": {
+    "raw": "tech house",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1388282
+  },
+  "Sara Landry": {
+    "raw": "minimal techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1227736
+  },
+  "Sosa": {
+    "raw": "trance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 14319905
+  },
+  "Torren Foot": {
+    "raw": "australian",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 806678
+  },
+  "Villager": {
+    "raw": "folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 33601
+  },
+  "VNSSA": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 150613
+  },
+  "YDG": {
+    "raw": "Korean",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1075647
+  },
+  "1900Rugrat": {
+    "raw": "florida",
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 2440688
+  },
+  "Aly & AJ": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 1635603
+  },
+  "Austin Snell": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 1282147
+  },
+  "Ava Maybee": {
+    "raw": "singer-songwriter",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 60911
+  },
+  "Badflower": {
+    "raw": "my top songs",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 782052
+  },
+  "Benson Boone": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 40799493
+  },
+  "Bloodywood": {
+    "raw": "neofolk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 514012
+  },
+  "Bombargo": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 190071
+  },
+  "Chaparelle": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 65150
+  },
+  "Dispatch": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 823145
+  },
+  "Eggy": {
+    "raw": "jam band",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 19691
+  },
+  "Everclear": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 3228827
+  },
+  "Frost Children": {
+    "raw": "hyperpop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 559372
+  },
+  "GASHI": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 932734
+  },
+  "Iann Dior": {
+    "raw": "emo rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 9016679
+  },
+  "Jack's Mannequin": {
+    "raw": "piano rock",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 409328
+  },
+  "Jinjer": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 621719
+  },
+  "Kashus Culpepper": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 757310
+  },
+  "Lauren Watkins": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 271794
+  },
+  "Megan Thee Stallion": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 25626754
+  },
+  "Natasha Bedingfield": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 24519221
+  },
+  "Nettspend": {
+    "raw": "cloud rap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1822932
+  },
+  "Real Boston Richey": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 2698655
+  },
+  "Saxsquatch": {
+    "raw": "cover",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 56929
+  },
+  "Snow Wife": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 876909
+  },
+  "Tee Grizzley": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 5652096
+  },
+  "The Killers": {
+    "raw": "indie",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 33941531
+  },
+  "Whiskey Myers": {
+    "raw": "Southern Rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 8092341
+  },
+  "AHEE": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 423330
+  },
+  "Ahmed Spins": {
+    "raw": "deep house",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1318079
+  },
+  "Avalon Emerson": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 406848
+  },
+  "Beltran": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1229899
+  },
+  "Dimension": {
+    "raw": "Drum and bass",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2179617
+  },
+  "Dixon's Violin": {
+    "raw": null,
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1305
+  },
+  "Eater": {
+    "raw": "punk",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 6293
+  },
+  "FGUKERS": {
+    "raw": null,
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 2109280
+  },
+  "Fisher": {
+    "raw": "female vocalists",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 19781787
+  },
+  "Interplanetary Criminal": {
+    "raw": "UK Garage",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3957119
+  },
+  "Jade Cicada": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 67068
+  },
+  "Justice": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 7492916
+  },
+  "Khruangbin": {
+    "raw": "funk",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 7085156
+  },
+  "Liquid Stranger": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 348038
+  },
+  "Maz": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 14552964
+  },
+  "Mike Posner": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 22036669
+  },
+  "Of The Trees": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 845668
+  },
+  "Ray Volpe": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 652118
+  },
+  "SOTA": {
+    "raw": "jump up",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 193602
+  },
+  "Tiesto": {
+    "raw": "trance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 34457441
+  },
+  "Vintage Culture": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 7109880
+  },
+  "Wakyin": {
+    "raw": "dance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2686659
+  },
+  "Zingara": {
+    "raw": "alternative",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 236816
+  },
+  "Alexandra Kay": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 819305
+  },
+  "ATLiens": {
+    "raw": "trap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 665707
+  },
+  "Beabadoobee": {
+    "raw": "indie pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 24743984
+  },
+  "Dope Lemon": {
+    "raw": "australian",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 3134013
+  },
+  "Flatland Cavalry": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 3237845
+  },
+  "Ginger Root": {
+    "raw": "funk",
+    "bucketed": "Funk / Soul",
+    "spotify_monthly_listeners": 514346
+  },
+  "Goldie Boutilier": {
+    "raw": "Canadian",
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 1512547
+  },
+  "Goose": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1405217
+  },
+  "Gorgon City": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3193732
+  },
+  "Grace Bowers": {
+    "raw": null,
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 37068
+  },
+  "Jessie Murph": {
+    "raw": "pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 11616317
+  },
+  "Marcus King": {
+    "raw": "blues",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 2866897
+  },
+  "Max Styler": {
+    "raw": "EDM",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1761523
+  },
+  "Mt. Joy": {
+    "raw": "folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 4931577
+  },
+  "Nelly": {
+    "raw": "Hip-Hop",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 24080225
+  },
+  "RL Grime": {
+    "raw": "trap",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1448725
+  },
+  "The Lemon Twigs": {
+    "raw": "power pop",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 244964
+  },
+  "Treaty Oak Revival": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 7977371
+  },
+  "Tyla": {
+    "raw": "rnb",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 32380653
+  },
+  "Wave to Earth": {
+    "raw": "Korean",
+    "bucketed": "Indie / Pop",
+    "spotify_monthly_listeners": 6714058
+  },
+  "Wisp": {
+    "raw": "idm",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2490021
+  },
+  "200 Stab Wounds": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 184046
+  },
+  "All That Remains": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1444673
+  },
+  "Angelmaker": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 225613
+  },
+  "Arch Enemy": {
+    "raw": "Melodic Death Metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 847117
+  },
+  "As I Lay Dying": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 808364
+  },
+  "Boundaries": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 282362
+  },
+  "Bullet For My Valentine": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 5006372
+  },
+  "CANDY": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1437
+  },
+  "Caskets": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1032691
+  },
+  "Converge": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 333435
+  },
+  "Dead Heat": {
+    "raw": "crossover",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 11342
+  },
+  "Deafheaven": {
+    "raw": "black metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 210156
+  },
+  "ERRA": {
+    "raw": "Progressive Metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1125920
+  },
+  "Filter": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1929858
+  },
+  "Fit For A King": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1063073
+  },
+  "Fit For An Autopsy": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 417613
+  },
+  "Frozen Soul": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 188851
+  },
+  "Gatecreeper": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 64987
+  },
+  "Health": {
+    "raw": "noise rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 1444839
+  },
+  "I Set My Friends On Fire": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 235327
+  },
+  "Incubus": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 10176946
+  },
+  "Invent Animate": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 251124
+  },
+  "Jimmy Eat World": {
+    "raw": "alternative rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 10387364
+  },
+  "Killswitch Engage": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 3382904
+  },
+  "Mastodon": {
+    "raw": "Progressive metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1147437
+  },
+  "Nevertel": {
+    "raw": "rapcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1123103
+  },
+  "Obituary": {
+    "raw": "death metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 317766
+  },
+  "Pain of Truth": {
+    "raw": "hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 105988
+  },
+  "Quicksand": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 86269
+  },
+  "Sevendust": {
+    "raw": "alternative metal",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1392938
+  },
+  "Shadow of Intent": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 369369
+  },
+  "Silent Planet": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 618900
+  },
+  "Silverstein": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1592191
+  },
+  "The Acacia Strain": {
+    "raw": "deathcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 178041
+  },
+  "The Devil Wears Prada": {
+    "raw": "metalcore",
+    "bucketed": "Metal",
+    "spotify_monthly_listeners": 1121032
+  },
+  "Underoath": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1354697
+  },
+  "Wind Walkers": {
+    "raw": "post-hardcore",
+    "bucketed": "Hardcore / Punk",
+    "spotify_monthly_listeners": 1309067
+  },
+  "Kaleo": {
+    "raw": "blues rock",
+    "bucketed": "Rock",
+    "spotify_monthly_listeners": 12391658
+  },
+  "Kaskade": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 4653840
+  },
+  "Carl Cox": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1185365
+  },
+  "Charlotte de Witte": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1886553
+  },
+  "Dubfire": {
+    "raw": "minimal",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 152966
+  },
+  "HAAi": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 571895
+  },
+  "HiTech": {
+    "raw": "ghettotech",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 36613
+  },
+  "Joris Voorn": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1692733
+  },
+  "Klangkuenstler": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 733873
+  },
+  "Layton Giordani": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2065645
+  },
+  "Patrick Topping": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 431938
+  },
+  "Sonny Fodera": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 8678610
+  },
+  "Adrenalize": {
+    "raw": "hardstyle",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 274785
+  },
+  "Afrojack": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 26065969
+  },
+  "Alesso": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 16918399
+  },
+  "Alok": {
+    "raw": "electronic",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 24637821
+  },
+  "Amelie Lens": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1389126
+  },
+  "Andy C": {
+    "raw": "Drum and bass",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 779085
+  },
+  "Armin van Buuren": {
+    "raw": "trance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 14145974
+  },
+  "Da Tweekaz": {
+    "raw": "hardstyle",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1746605
+  },
+  "Dennis Cruz": {
+    "raw": "tech-house",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 613610
+  },
+  "Eli Brown": {
+    "raw": "techno",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1954587
+  },
+  "Francis Mercier": {
+    "raw": "latin",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 4872829
+  },
+  "Korolova": {
+    "raw": "Melodic House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1167373
+  },
+  "Level Up": {
+    "raw": "hands up",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 397075
+  },
+  "Miss Monique": {
+    "raw": "House",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1078931
+  },
+  "Omiki": {
+    "raw": "psytrance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1186829
+  },
+  "Partiboi69": {
+    "raw": "ghettotech",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 206428
+  },
+  "Shlomo": {
+    "raw": "beatbox",
+    "bucketed": "Other",
+    "spotify_monthly_listeners": 129449
+  },
+  "Skream": {
+    "raw": "dubstep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 574012
+  },
+  "Sub Zero Project": {
+    "raw": "hardstyle",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1255618
+  },
+  "Trivecta": {
+    "raw": "Brostep",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 529277
+  },
+  "Vini Vici": {
+    "raw": "psytrance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 3561965
+  },
+  "Abby Anderson": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 314654
+  },
+  "Avery Anna": {
+    "raw": "country pop",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 8258221
+  },
+  "Drew Parker": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 185480
+  },
+  "Jelly Roll": {
+    "raw": "rap",
+    "bucketed": "Hip-Hop / R&B",
+    "spotify_monthly_listeners": 22425166
+  },
+  "John Morgan": {
+    "raw": "folk",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 733205
+  },
+  "Lanie Gardner": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 1363174
+  },
+  "Mae Estes": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 172712
+  },
+  "Shaboozey": {
+    "raw": "country",
+    "bucketed": "Country / Folk",
+    "spotify_monthly_listeners": 18465791
+  },
+  "Above & Beyond": {
+    "raw": "trance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 2063313
+  },
+  "Boris Brejcha": {
+    "raw": "minimal",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1709279
+  },
+  "Infected Mushroom": {
+    "raw": "psytrance",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 786926
+  },
+  "Shermanology": {
+    "raw": "curacao",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 1460972
+  },
+  "Zedd": {
+    "raw": "electro house",
+    "bucketed": "Electronic",
+    "spotify_monthly_listeners": 18771354
+  }
+}
